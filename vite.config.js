@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react';
 // set base to '/'.
 export default defineConfig({
   plugins: [react()],
-  base: process.env.VITE_BASE || '/chillout-rio/',
+  base: process.env.VITE_BASE || '/',
   build: {
     outDir: 'dist',
     assetsInlineLimit: 4096, // inline small assets, keep big images as files

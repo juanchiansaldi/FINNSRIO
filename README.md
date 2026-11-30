@@ -1,6 +1,6 @@
-# Chill Out Rio Beach Club
+# Finns Rio Beach Club
 
-Sitio web del Chill Out · Rio Beach Club by Finns (Sushi Praiano), em Recreio dos Bandeirantes.
+Sitio web de Finns Rio Beach Club (gastronomía internacional y sushi), en Copacabana, Río de Janeiro. En producción: https://finnsrio.com
 
 ## Stack
 - React 18 + Vite 5
@@ -37,17 +37,17 @@ https://www.google.com/maps/place/Finns+Rio+Beach+Club
 git init
 git add .
 git commit -m "Initial commit"
-gh repo create chillout-rio --public --source=. --push
+gh repo create FINNSRIO --public --source=. --push
 # o manualmente: crear repo en github.com, después:
-# git remote add origin https://github.com/TU_USUARIO/chillout-rio.git
+# git remote add origin https://github.com/TU_USUARIO/FINNSRIO.git
 # git push -u origin main
 ```
 
 ### Paso 2 — Configurar el `base` en `vite.config.js`
 
-Si tu sitio queda en `https://TU_USUARIO.github.io/chillout-rio/` (lo más común):
+Si tu sitio queda en `https://TU_USUARIO.github.io/FINNSRIO/` (lo más común):
 - Editá `.github/workflows/deploy.yml` línea con `VITE_BASE` y poné el nombre real de tu repo: `VITE_BASE: '/nombre-de-tu-repo/'`
-- Si vas a usar un dominio propio (ej. `chillout.com.br`): `VITE_BASE: '/'`
+- Si vas a usar un dominio propio (ej. `finnsrio.com`, que es el caso de hoy): `VITE_BASE: '/'`
 
 ### Paso 3 — Habilitar GitHub Pages
 
