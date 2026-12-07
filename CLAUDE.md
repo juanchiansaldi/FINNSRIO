@@ -43,6 +43,16 @@ La rama de producción es `master`. Todo cambio va en rama propia con PR.
   marcas. El cliente pidió sacar Chill Out entero y dejar Finns con las dos cartas. Se fue el
   logo doble, el logo de Chill Out, el favicon del pez y el pie, la bajada "Sushi Praiano" y
   las etiquetas de marca en las pestañas. No volver a nombrar Chill Out en ningún lado.
+- **Carta de diciembre 2026 (7/12/2026).** El cliente mandó tres PDF (comida, bebidas y sushi) y se
+  actualizó todo contra ellos: precios, porciones de sushi (niguiri y gunkan 8, sashimi 12, makis y
+  hots 16), categoría nueva `barcas` (ids `B01`–`B03`) y `int_acai`. El açaí pasó de la carta de
+  sushi a la internacional. Se dieron de baja los que el PDF ya no trae (sushi 006, 007, 009, 012,
+  018, 035, 044; Açaí Baby; Croquete de Carne; Heineken; Whisky 12 anos; Pizza Calabresa c/ Catupiry).
+  El PDF de sushi todavía dice "Chill Out": en el sitio esos platos siguen como Finns.
+- **`NO_PHOTO` (en `DishImage`)**: ids cuyo plato cambió y la foto vieja ya no corresponde (058, 060,
+  063, I004, I063, I117, I140). Muestran el ícono. Cuando llegue la foto nueva, se saca el id de ahí.
+- **Los ids del sitio no siempre son el número del PDF** (ej. I054/I055 e I063/I064 están cruzados)
+  porque las fotos van atadas al id. Para actualizar precios, guiarse por el nombre, no por el número.
 - **Cuatro platos cambiaron de nombre** ese día porque llevaban la marca: Finns Sando (006),
   Nacho Finns (010), Hot Finns (050) y Combinado Finns (052). Los nombres los eligió Albor y
   quedaron a confirmar por el cliente.
