@@ -1137,14 +1137,14 @@ function DisplayTitle({ parts, theme, className = '' }) {
   );
 }
 
-// Platos que cambiaron en la carta de dic/2026: su foto vieja ya no corresponde.
-const NO_PHOTO = new Set(['058','060','063','I004','I063','I117','I140']);
+// Platos de sushi que cambiaron en dic/2026: la foto nueva está en public/photos y le gana a la vieja embebida.
+const FILE_PHOTO = new Set(['058','060','063']);
 function DishImage({ id, alt, className }) {
   // Lookup order: 1) inline base64 in PHOTOS (legacy sushi photos), 2) /public/photos/{id}.jpg,
   // 3) fallback gradient + ChefHat icon when the <img> errors out.
-  const inline = NO_PHOTO.has(id) ? null : PHOTOS[id];
+  const inline = FILE_PHOTO.has(id) ? null : PHOTOS[id];
   const fileUrl = BASE + `photos/${id}.webp`;
-  const [errored, setErrored] = useState(NO_PHOTO.has(id));
+  const [errored, setErrored] = useState(false);
 
   if (!inline && errored) {
     return (
