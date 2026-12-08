@@ -49,8 +49,11 @@ La rama de producción es `master`. Todo cambio va en rama propia con PR.
   sushi a la internacional. Se dieron de baja los que el PDF ya no trae (sushi 006, 007, 009, 012,
   018, 035, 044; Açaí Baby; Croquete de Carne; Heineken; Whisky 12 anos; Pizza Calabresa c/ Catupiry).
   El PDF de sushi todavía dice "Chill Out": en el sitio esos platos siguen como Finns.
-- **`NO_PHOTO` (en `DishImage`)**: ids cuyo plato cambió y la foto vieja ya no corresponde (058, 060,
-  063, I004, I063, I117, I140). Muestran el ícono. Cuando llegue la foto nueva, se saca el id de ahí.
+- **Fotos de los platos nuevos (7/12/2026): generadas con IA** en Gemini (cuenta de Google de Juan, gratis;
+  Higgsfield estaba sin créditos), mismo estilo que el resto: mesa de madera oscura, luz cálida, 1:1,
+  1024 px, webp. Son ilustrativas hasta que el cliente mande fotos reales.
+- **`FILE_PHOTO` (en `DishImage`)**: ids de sushi (058, 060, 063) cuyo plato cambió; ahí el archivo de
+  `public/photos` le gana a la foto vieja embebida en `PHOTOS`.
 - **Los ids del sitio no siempre son el número del PDF** (ej. I054/I055 e I063/I064 están cruzados)
   porque las fotos van atadas al id. Para actualizar precios, guiarse por el nombre, no por el número.
 - **Cuatro platos cambiaron de nombre** ese día porque llevaban la marca: Finns Sando (006),
